@@ -467,11 +467,12 @@
 .timepoint:nth-child(7 of .timepoint), .timedot:nth-child(7 of .timedot) {grid-row: 7/8;}
 .timepoint:nth-child(8 of .timepoint), .timedot:nth-child(8 of .timedot) {grid-row: 8/9;}
 .timepoint:nth-child(9 of .timepoint), .timedot:nth-child(9 of .timedot) {grid-row: 9/10;}
+.timepoint:nth-child(10 of .timepoint), .timedot:nth-child(10 of .timedot) {grid-row: 10/11;}
 
 .line{
     z-index: -1;
     height: 100%;
-    grid-area: 1 / 1 / 10 / 2;
+    grid-area: 1 / 1 / 11 / 2;
     margin-left: 7px;
     border-left: 2px solid var(--light-text-primary);
     .dark &{border-left: 2px solid var(--dark-text-primary);}
